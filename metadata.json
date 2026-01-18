@@ -1,0 +1,8 @@
+{
+  "name": "KingdomIntellEcosys",
+  "description": "A comprehensive spiritual encyclopedia and AI-driven divine guidance system providing biblical knowledge, healing prayers, and deep theological insights for the global community.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
